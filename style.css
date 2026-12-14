@@ -12,7 +12,6 @@ body {
     align-items: center;
     justify-content: space-between;
     gap: 40px;
-    max-width: 1000px;
     margin: 0 auto 0 0;
     padding: 40px;
 }
@@ -44,18 +43,20 @@ table {
 h1 {
     -webkit-text-stroke: 1.6px black;
     text-align: center;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family: 'Arial Black', Gadget, sans-serif;
     color: white;
-    font-size: 70px;
+    font-size: 121px;
+    transform: translateY(-70px)
 
 }
 
 h2 {
     color: white;
     -webkit-text-stroke: 0.5px black;
-    text-align: left;
+    text-align: center;
     font-size: 60px;
-    margin-left: 50px;
+    margin-left: 275px;
+    transform: translateY(-169px)
 }
 
 p {
@@ -63,14 +64,15 @@ p {
     -webkit-text-stroke: 0.5px black;
     text-align: center;
     font-size: 50px;
-    margin-right: 45px;
+    margin-left: 300px;
+    transform: translateY(-169px)
 }
 .download-btn {
     display: inline-block;
     padding: 50px 100px;
-    margin-left: 1300px;
+    margin-left: 770px;
     position: relative;
-    transform: translateY(-250px);
+    transform: translateY(-170px);
 
     background: #00aaff;
     color: white;
